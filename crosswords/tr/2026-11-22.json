@@ -1,0 +1,167 @@
+{
+ "date": "2026-11-22",
+ "lang": "tr",
+ "width": 12,
+ "height": 13,
+ "secret": "CESARET",
+ "secret_cells": [
+  [
+   7,
+   6
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   3,
+   10
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   5,
+   6
+  ]
+ ],
+ "words": [
+  {
+   "n": 1,
+   "dir": "across",
+   "x": 2,
+   "y": 0,
+   "answer": "PEMBE",
+   "clue": "Kırmızı ile beyazın karışımı renk"
+  },
+  {
+   "n": 4,
+   "dir": "across",
+   "x": 1,
+   "y": 2,
+   "answer": "ADIM",
+   "clue": "Yürürken bir ayağı öne atma"
+  },
+  {
+   "n": 6,
+   "dir": "across",
+   "x": 5,
+   "y": 3,
+   "answer": "PENGUEN",
+   "clue": "Uçamayan, kutuplarda yaşayan kuş"
+  },
+  {
+   "n": 7,
+   "dir": "across",
+   "x": 0,
+   "y": 4,
+   "answer": "GOL",
+   "clue": "Futbolda topun ağlara girmesi"
+  },
+  {
+   "n": 10,
+   "dir": "across",
+   "x": 2,
+   "y": 6,
+   "answer": "POSTACI",
+   "clue": "Mektupları dağıtan kişi"
+  },
+  {
+   "n": 12,
+   "dir": "across",
+   "x": 0,
+   "y": 8,
+   "answer": "ZÜRAFA",
+   "clue": "Boynu çok uzun hayvan"
+  },
+  {
+   "n": 13,
+   "dir": "across",
+   "x": 7,
+   "y": 8,
+   "answer": "AYNA",
+   "clue": "Yüzümüzü görmemizi sağlayan parlak cam"
+  },
+  {
+   "n": 14,
+   "dir": "across",
+   "x": 2,
+   "y": 10,
+   "answer": "HARİTA",
+   "clue": "Yeryüzünün çizimi"
+  },
+  {
+   "n": 15,
+   "dir": "across",
+   "x": 3,
+   "y": 12,
+   "answer": "SAKSI",
+   "clue": "İçinde çiçek yetiştirilen toprak kap"
+  },
+  {
+   "n": 2,
+   "dir": "down",
+   "x": 6,
+   "y": 0,
+   "answer": "EJDERHA",
+   "clue": "Masallardaki ateş püskürten yaratık"
+  },
+  {
+   "n": 3,
+   "dir": "down",
+   "x": 10,
+   "y": 0,
+   "answer": "GAZETE",
+   "clue": "Her gün haberlerle basılan yayın"
+  },
+  {
+   "n": 5,
+   "dir": "down",
+   "x": 2,
+   "y": 2,
+   "answer": "DOLAP",
+   "clue": "Eşya konan kapaklı mobilya"
+  },
+  {
+   "n": 8,
+   "dir": "down",
+   "x": 4,
+   "y": 4,
+   "answer": "MİSAFİR",
+   "clue": "Konuk kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 9,
+   "dir": "down",
+   "x": 0,
+   "y": 6,
+   "answer": "MÜZİK",
+   "clue": "Seslerle yapılan sanat"
+  },
+  {
+   "n": 11,
+   "dir": "down",
+   "x": 10,
+   "y": 7,
+   "answer": "HAYAL",
+   "clue": "Düş kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 13,
+   "dir": "down",
+   "x": 7,
+   "y": 8,
+   "answer": "AŞAĞI",
+   "clue": "Yukarı kelimesinin zıt anlamlısı"
+  }
+ ]
+}
