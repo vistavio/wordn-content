@@ -1,0 +1,175 @@
+{
+ "date": "2026-11-29",
+ "lang": "tr",
+ "width": 12,
+ "height": 13,
+ "secret": "KUTLAMA",
+ "secret_cells": [
+  [
+   3,
+   0
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   7,
+   0
+  ]
+ ],
+ "words": [
+  {
+   "n": 4,
+   "dir": "across",
+   "x": 2,
+   "y": 1,
+   "answer": "BARDAK",
+   "clue": "Su içilen kap"
+  },
+  {
+   "n": 7,
+   "dir": "across",
+   "x": 6,
+   "y": 3,
+   "answer": "MAĞAZA",
+   "clue": "Satış yapılan dükkân"
+  },
+  {
+   "n": 8,
+   "dir": "across",
+   "x": 0,
+   "y": 4,
+   "answer": "CÖMERT",
+   "clue": "Cimri kelimesinin zıt anlamlısı"
+  },
+  {
+   "n": 11,
+   "dir": "across",
+   "x": 5,
+   "y": 6,
+   "answer": "FIRIN",
+   "clue": "Ekmek pişirilen yer"
+  },
+  {
+   "n": 12,
+   "dir": "across",
+   "x": 5,
+   "y": 8,
+   "answer": "SAYGI",
+   "clue": "Hürmet kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 13,
+   "dir": "across",
+   "x": 2,
+   "y": 9,
+   "answer": "KUPA",
+   "clue": "Şampiyona verilen ödül kabı"
+  },
+  {
+   "n": 14,
+   "dir": "across",
+   "x": 5,
+   "y": 10,
+   "answer": "BİLGİ",
+   "clue": "Öğrenilerek edinilen şey"
+  },
+  {
+   "n": 16,
+   "dir": "across",
+   "x": 0,
+   "y": 11,
+   "answer": "KIŞ",
+   "clue": "Yılın en soğuk mevsimi"
+  },
+  {
+   "n": 1,
+   "dir": "down",
+   "x": 3,
+   "y": 0,
+   "answer": "KARDEŞ",
+   "clue": "Aynı anne babadan olan kişilerin her biri"
+  },
+  {
+   "n": 2,
+   "dir": "down",
+   "x": 7,
+   "y": 0,
+   "answer": "AKŞAM",
+   "clue": "Güneş battıktan sonraki saatler"
+  },
+  {
+   "n": 3,
+   "dir": "down",
+   "x": 0,
+   "y": 1,
+   "answer": "SİNCAP",
+   "clue": "Ağaçta yaşayan, fındık seven hayvan"
+  },
+  {
+   "n": 5,
+   "dir": "down",
+   "x": 9,
+   "y": 2,
+   "answer": "YARIN",
+   "clue": "Bugünden bir sonraki gün"
+  },
+  {
+   "n": 6,
+   "dir": "down",
+   "x": 11,
+   "y": 2,
+   "answer": "ÇANTA",
+   "clue": "Eşya taşımaya yarayan, saplı kap"
+  },
+  {
+   "n": 9,
+   "dir": "down",
+   "x": 6,
+   "y": 5,
+   "answer": "KITA",
+   "clue": "Şiirde dört dizeden oluşan bölüm"
+  },
+  {
+   "n": 10,
+   "dir": "down",
+   "x": 2,
+   "y": 6,
+   "answer": "BAYKUŞ",
+   "clue": "Geceleri öten, iri gözlü kuş"
+  },
+  {
+   "n": 12,
+   "dir": "down",
+   "x": 5,
+   "y": 8,
+   "answer": "SABAH",
+   "clue": "Günün ilk saatleri"
+  },
+  {
+   "n": 15,
+   "dir": "down",
+   "x": 8,
+   "y": 10,
+   "answer": "GÖL",
+   "clue": "Karayla çevrili büyük su birikintisi"
+  }
+ ]
+}
