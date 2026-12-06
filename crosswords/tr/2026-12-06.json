@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-06",
+ "lang": "tr",
+ "width": 12,
+ "height": 13,
+ "secret": "BAŞARI",
+ "secret_cells": [
+  [
+   7,
+   5
+  ],
+  [
+   11,
+   7
+  ],
+  [
+   10,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   9,
+   2
+  ],
+  [
+   11,
+   1
+  ]
+ ],
+ "words": [
+  {
+   "n": 3,
+   "dir": "across",
+   "x": 2,
+   "y": 1,
+   "answer": "DAĞ",
+   "clue": "Çevresinden çok yüksek olan yer"
+  },
+  {
+   "n": 4,
+   "dir": "across",
+   "x": 8,
+   "y": 1,
+   "answer": "SARI",
+   "clue": "Limonun rengi"
+  },
+  {
+   "n": 6,
+   "dir": "across",
+   "x": 5,
+   "y": 3,
+   "answer": "ERKEN",
+   "clue": "Geç kelimesinin zıt anlamlısı"
+  },
+  {
+   "n": 7,
+   "dir": "across",
+   "x": 1,
+   "y": 4,
+   "answer": "PİLOT",
+   "clue": "Uçak kullanan kişi"
+  },
+  {
+   "n": 9,
+   "dir": "across",
+   "x": 0,
+   "y": 6,
+   "answer": "ÇAYDANLIK",
+   "clue": "Çay demlemeye yarayan kap"
+  },
+  {
+   "n": 14,
+   "dir": "across",
+   "x": 7,
+   "y": 9,
+   "answer": "KOMŞU",
+   "clue": "Yakınımızda oturan kişi"
+  },
+  {
+   "n": 15,
+   "dir": "across",
+   "x": 0,
+   "y": 10,
+   "answer": "YUMURTA",
+   "clue": "Tavuğun yumurtladığı, kahvaltıda yenen besin"
+  },
+  {
+   "n": 1,
+   "dir": "down",
+   "x": 3,
+   "y": 0,
+   "answer": "ÇATAL",
+   "clue": "Yemeği batırarak almaya yarayan araç"
+  },
+  {
+   "n": 2,
+   "dir": "down",
+   "x": 9,
+   "y": 0,
+   "answer": "KARNE",
+   "clue": "Öğrencinin notlarını gösteren belge"
+  },
+  {
+   "n": 5,
+   "dir": "down",
+   "x": 5,
+   "y": 2,
+   "answer": "YETENEK",
+   "clue": "Kabiliyet kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 8,
+   "dir": "down",
+   "x": 7,
+   "y": 5,
+   "answer": "BIÇAK",
+   "clue": "Kesmeye yarayan araç"
+  },
+  {
+   "n": 10,
+   "dir": "down",
+   "x": 3,
+   "y": 6,
+   "answer": "DOĞRU",
+   "clue": "Yanlış kelimesinin zıt anlamlısı"
+  },
+  {
+   "n": 11,
+   "dir": "down",
+   "x": 11,
+   "y": 6,
+   "answer": "HAVUÇ",
+   "clue": "Tavşanların sevdiği turuncu sebze"
+  },
+  {
+   "n": 12,
+   "dir": "down",
+   "x": 9,
+   "y": 7,
+   "answer": "CÜMLE",
+   "clue": "Bir yargı bildiren söz dizisi"
+  },
+  {
+   "n": 13,
+   "dir": "down",
+   "x": 1,
+   "y": 8,
+   "answer": "OYUN",
+   "clue": "Eğlenmek için yapılan etkinlik"
+  },
+  {
+   "n": 16,
+   "dir": "down",
+   "x": 5,
+   "y": 10,
+   "answer": "TUZ",
+   "clue": "Yemeğe lezzet veren beyaz taneler"
+  }
+ ]
+}
