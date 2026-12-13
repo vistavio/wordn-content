@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-13",
+ "lang": "tr",
+ "width": 12,
+ "height": 13,
+ "secret": "KARPUZ",
+ "secret_cells": [
+  [
+   8,
+   10
+  ],
+  [
+   4,
+   12
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   12
+  ],
+  [
+   0,
+   11
+  ],
+  [
+   2,
+   11
+  ]
+ ],
+ "words": [
+  {
+   "n": 1,
+   "dir": "across",
+   "x": 1,
+   "y": 0,
+   "answer": "CESUR",
+   "clue": "Korkak kelimesinin zıt anlamlısı"
+  },
+  {
+   "n": 4,
+   "dir": "across",
+   "x": 0,
+   "y": 3,
+   "answer": "MUTLU",
+   "clue": "Mutsuz kelimesinin zıt anlamlısı"
+  },
+  {
+   "n": 7,
+   "dir": "across",
+   "x": 1,
+   "y": 5,
+   "answer": "FIKRA",
+   "clue": "Kısa, güldürücü hikâye"
+  },
+  {
+   "n": 9,
+   "dir": "across",
+   "x": 7,
+   "y": 5,
+   "answer": "ŞATO",
+   "clue": "Masallardaki kale gibi büyük köşk"
+  },
+  {
+   "n": 12,
+   "dir": "across",
+   "x": 4,
+   "y": 8,
+   "answer": "ANAHTAR",
+   "clue": "Kilidi açmaya yarayan araç"
+  },
+  {
+   "n": 14,
+   "dir": "across",
+   "x": 0,
+   "y": 9,
+   "answer": "ORMAN",
+   "clue": "Ağaçlarla kaplı geniş alan"
+  },
+  {
+   "n": 16,
+   "dir": "across",
+   "x": 1,
+   "y": 12,
+   "answer": "CEVAP",
+   "clue": "Yanıt kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 17,
+   "dir": "across",
+   "x": 8,
+   "y": 12,
+   "answer": "MAVİ",
+   "clue": "Gökyüzünün rengi"
+  },
+  {
+   "n": 2,
+   "dir": "down",
+   "x": 3,
+   "y": 0,
+   "answer": "SÖZLÜK",
+   "clue": "Kelimelerin anlamlarının yazıldığı kitap"
+  },
+  {
+   "n": 3,
+   "dir": "down",
+   "x": 1,
+   "y": 2,
+   "answer": "MUTFAK",
+   "clue": "Yemek pişirilen oda"
+  },
+  {
+   "n": 5,
+   "dir": "down",
+   "x": 8,
+   "y": 3,
+   "answer": "AĞAÇ",
+   "clue": "Gövdesi odun olan büyük bitki"
+  },
+  {
+   "n": 6,
+   "dir": "down",
+   "x": 10,
+   "y": 4,
+   "answer": "ŞOFÖR",
+   "clue": "Taşıt kullanan kişi"
+  },
+  {
+   "n": 8,
+   "dir": "down",
+   "x": 4,
+   "y": 5,
+   "answer": "ROMAN",
+   "clue": "Uzun düzyazı hikâye kitabı"
+  },
+  {
+   "n": 10,
+   "dir": "down",
+   "x": 6,
+   "y": 7,
+   "answer": "DAVUL",
+   "clue": "Tokmakla vurularak çalınan çalgı"
+  },
+  {
+   "n": 11,
+   "dir": "down",
+   "x": 0,
+   "y": 8,
+   "answer": "DOĞU",
+   "clue": "Güneşin doğduğu yön"
+  },
+  {
+   "n": 13,
+   "dir": "down",
+   "x": 8,
+   "y": 8,
+   "answer": "TAKIM",
+   "clue": "Birlikte oynayan oyuncular topluluğu"
+  },
+  {
+   "n": 15,
+   "dir": "down",
+   "x": 2,
+   "y": 9,
+   "answer": "MÜZE",
+   "clue": "Eski ve değerli eserlerin sergilendiği yer"
+  }
+ ]
+}
