@@ -156,12 +156,12 @@
   },
   {
    "id": "room_park_playground",
-   "version": 1,
+   "version": 2,
    "min_app": 21,
-   "file": "art/room_park_playground_v1.zip",
-   "size": 607343,
-   "sha256": "eb9989a186fbe3e55f82593361cafc14be51a98747994f5978a6e27eafa1df63",
-   "url": "https://cdn.jsdelivr.net/gh/vistavio/wordn-content@dbeb49d2c08b903d86940d97fea41e23712a5901/art/room_park_playground_v1.zip"
+   "file": "art/room_park_playground_v2.zip",
+   "size": 788633,
+   "sha256": "80f9f4fba0b92cd2f789ad58b0157f98b82c92fd541e02fdc4c880c655118c41",
+   "url": "https://cdn.jsdelivr.net/gh/vistavio/wordn-content@5c0a7a0ffadffb0c378d8dc169afa671f93fc942/art/room_park_playground_v2.zip"
   },
   {
    "id": "room_park_trees",
