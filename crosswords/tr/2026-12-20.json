@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-20",
+ "lang": "tr",
+ "width": 12,
+ "height": 13,
+ "secret": "YILDIZ",
+ "secret_cells": [
+  [
+   7,
+   10
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   10,
+   8
+  ],
+  [
+   5,
+   1
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   9,
+   1
+  ]
+ ],
+ "words": [
+  {
+   "n": 1,
+   "dir": "across",
+   "x": 0,
+   "y": 0,
+   "answer": "SEVGİ",
+   "clue": "Birine duyulan yakınlık ve bağlılık"
+  },
+  {
+   "n": 4,
+   "dir": "across",
+   "x": 5,
+   "y": 1,
+   "answer": "DENİZCİ",
+   "clue": "Gemide çalışan kişi"
+  },
+  {
+   "n": 6,
+   "dir": "across",
+   "x": 0,
+   "y": 4,
+   "answer": "KALABALIK",
+   "clue": "Tenha kelimesinin zıt anlamlısı"
+  },
+  {
+   "n": 8,
+   "dir": "across",
+   "x": 1,
+   "y": 6,
+   "answer": "BİLMECE",
+   "clue": "Cevabı tahmin edilmesi istenen eğlenceli soru"
+  },
+  {
+   "n": 11,
+   "dir": "across",
+   "x": 7,
+   "y": 7,
+   "answer": "MESAJ",
+   "clue": "İleti kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 13,
+   "dir": "across",
+   "x": 1,
+   "y": 10,
+   "answer": "SANDALYE",
+   "clue": "Arkalıklı, tek kişilik oturak"
+  },
+  {
+   "n": 14,
+   "dir": "across",
+   "x": 4,
+   "y": 12,
+   "answer": "FIRTINA",
+   "clue": "Çok şiddetli rüzgâr"
+  },
+  {
+   "n": 1,
+   "dir": "down",
+   "x": 0,
+   "y": 0,
+   "answer": "SADIK",
+   "clue": "Vefalı kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 2,
+   "dir": "down",
+   "x": 3,
+   "y": 0,
+   "answer": "GRİ",
+   "clue": "Beyaz ile siyahın karışımı renk"
+  },
+  {
+   "n": 3,
+   "dir": "down",
+   "x": 11,
+   "y": 0,
+   "answer": "ÇİFTÇİ",
+   "clue": "Tarlada ürün yetiştiren kişi"
+  },
+  {
+   "n": 4,
+   "dir": "down",
+   "x": 5,
+   "y": 1,
+   "answer": "DOMATES",
+   "clue": "Salataya konan kırmızı sebze"
+  },
+  {
+   "n": 5,
+   "dir": "down",
+   "x": 8,
+   "y": 1,
+   "answer": "İNEK",
+   "clue": "Süt veren çiftlik hayvanı"
+  },
+  {
+   "n": 7,
+   "dir": "down",
+   "x": 3,
+   "y": 4,
+   "answer": "AİLE",
+   "clue": "Anne, baba ve çocuklardan oluşan topluluk"
+  },
+  {
+   "n": 9,
+   "dir": "down",
+   "x": 7,
+   "y": 6,
+   "answer": "EMNİYET",
+   "clue": "Güvenlik kelimesinin eş anlamlısı"
+  },
+  {
+   "n": 10,
+   "dir": "down",
+   "x": 10,
+   "y": 6,
+   "answer": "VALİZ",
+   "clue": "Yolculukta eşya taşınan büyük çanta"
+  },
+  {
+   "n": 12,
+   "dir": "down",
+   "x": 5,
+   "y": 9,
+   "answer": "BATI",
+   "clue": "Güneşin battığı yön"
+  }
+ ]
+}
