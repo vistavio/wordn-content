@@ -1,5 +1,15 @@
 {
- "packs": [],
+ "packs": [
+  {
+   "id": "park",
+   "version": 4,
+   "min_app": 21,
+   "file": "catalog/park_v4.zip",
+   "size": 3353,
+   "sha256": "9b0e2ee0cac850cb42fdb68f07e0eea5432caed118a63c2b2985b722aeb2e533",
+   "url": "https://cdn.jsdelivr.net/gh/vistavio/wordn-content@eb8b2bc9eceb6d4a77c8c0f75b7ca9166a8315d1/catalog/park_v4.zip"
+  }
+ ],
  "art": [
   {
    "id": "film_daily_gold",
@@ -165,12 +175,12 @@
   },
   {
    "id": "room_park_trees",
-   "version": 1,
+   "version": 2,
    "min_app": 21,
-   "file": "art/room_park_trees_v1.zip",
-   "size": 698174,
-   "sha256": "e367e61de6511d3295762cade18b1113011f72dcb75afd2414503100b5419f39",
-   "url": "https://cdn.jsdelivr.net/gh/vistavio/wordn-content@dbeb49d2c08b903d86940d97fea41e23712a5901/art/room_park_trees_v1.zip"
+   "file": "art/room_park_trees_v2.zip",
+   "size": 1052462,
+   "sha256": "4ebeab145fe7ac84389a5662cbeee9f04e3c858be470aba2669e90a5f2684995",
+   "url": "https://cdn.jsdelivr.net/gh/vistavio/wordn-content@eb8b2bc9eceb6d4a77c8c0f75b7ca9166a8315d1/art/room_park_trees_v2.zip"
   },
   {
    "id": "room_shelter_cats",
